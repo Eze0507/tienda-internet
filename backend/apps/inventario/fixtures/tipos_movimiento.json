@@ -1,0 +1,62 @@
+[
+  {
+    "model": "inventario.tipomovimiento",
+    "pk": 1,
+    "fields": { "nombre": "Apertura de Inventario", "editable": false, "tipo": "entrada", "es_traspaso": false }
+  },
+  {
+    "model": "inventario.tipomovimiento",
+    "pk": 2,
+    "fields": { "nombre": "Venta", "editable": false, "tipo": "salida", "es_traspaso": false }
+  },
+  {
+    "model": "inventario.tipomovimiento",
+    "pk": 3,
+    "fields": { "nombre": "Compra", "editable": false, "tipo": "entrada", "es_traspaso": false }
+  },
+  {
+    "model": "inventario.tipomovimiento",
+    "pk": 4,
+    "fields": { "nombre": "Traspaso", "editable": true, "tipo": "salida", "es_traspaso": true }
+  },
+  {
+    "model": "inventario.tipomovimiento",
+    "pk": 5,
+    "fields": { "nombre": "Traspaso Recepcion", "editable": false, "tipo": "entrada", "es_traspaso": true }
+  },
+  {
+    "model": "inventario.tipomovimiento",
+    "pk": 6,
+    "fields": { "nombre": "Merma", "editable": true, "tipo": "salida", "es_traspaso": false }
+  },
+  {
+    "model": "inventario.tipomovimiento",
+    "pk": 7,
+    "fields": { "nombre": "Consumo Interno", "editable": true, "tipo": "salida", "es_traspaso": false }
+  },
+  {
+    "model": "inventario.tipomovimiento",
+    "pk": 8,
+    "fields": { "nombre": "Devolucion de Cliente", "editable": true, "tipo": "entrada", "es_traspaso": false }
+  },
+  {
+    "model": "inventario.tipomovimiento",
+    "pk": 9,
+    "fields": { "nombre": "Devolucion a Proveedor", "editable": true, "tipo": "salida", "es_traspaso": false }
+  },
+  {
+    "model": "inventario.tipomovimiento",
+    "pk": 10,
+    "fields": { "nombre": "Bonificacion", "editable": true, "tipo": "entrada", "es_traspaso": false }
+  },
+  {
+    "model": "inventario.tipomovimiento",
+    "pk": 11,
+    "fields": { "nombre": "Sobrante", "editable": true, "tipo": "entrada", "es_traspaso": false }
+  },
+  {
+    "model": "inventario.tipomovimiento",
+    "pk": 12,
+    "fields": { "nombre": "Faltante", "editable": true, "tipo": "salida", "es_traspaso": false }
+  }
+]
